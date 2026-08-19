@@ -42,4 +42,5 @@ Blog-Viagens-Semantico/
 - Media query para adaptar o layout a telas pequenas.
 
 ### Preview on CodePen
-![Preview-do-Projeto](https://codepen.io/editor/Ildem96/embed/01a01aab-d741-7720-9d5c-d38d7bae5e00?default-tab=result&theme-id=-2)
+[Preview-do-Projeto](https://codepen.io/editor/Ildem96/embed/01a01aab-d741-7720-9d5c-d38d7bae5e00?default-tab=result&theme-id=-2)
+![preview](https://github.com/ildem96/Blog-de-Viagens/blob/main/img/animacao.gif?raw=true)
