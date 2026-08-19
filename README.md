@@ -41,5 +41,5 @@ Blog-Viagens-Semantico/
 - Organização visual de artigos, categorias e tags.
 - Media query para adaptar o layout a telas pequenas.
 
-### Preview
-[![Preview-do-Projeto](https://preview.com.br)]
+### Preview on CodePen
+![Preview-do-Projeto](https://codepen.io/editor/Ildem96/embed/01a01aab-d741-7720-9d5c-d38d7bae5e00?default-tab=result&theme-id=-2)
